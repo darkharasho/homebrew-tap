@@ -1,9 +1,9 @@
 class Valet < Formula
   desc "Headless browser daemon for AI agents"
   homepage "https://github.com/darkharasho/valet"
-  url "https://github.com/darkharasho/valet/releases/download/v0.6.2/valet-0.6.2-x86_64-linux.tar.gz"
-  version "0.6.2"
-  sha256 "3e595da52c87803e771319f0a4702df8d5b142fe5c11c296c56b7b407e0417b4"
+  url "https://github.com/darkharasho/valet/releases/download/v0.6.3/valet-0.6.3-x86_64-linux.tar.gz"
+  version "0.6.3"
+  sha256 "87ee5c13c5cbec6b61d609ffe7495e39e62b8cc2b7608d5c943372d5dbb27098"
   license "MIT"
 
   depends_on :linux
